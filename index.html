@@ -961,106 +961,162 @@
     <section class="skills" id="Skills">
         <h2 class="heading">Minhas <span>Skills</span></h2>
 
-        <div class="skills-legend" aria-label="Legenda de nível de vivência">
-            <span class="skills-legend-item">
-                <span class="skills-legend-dot skills-legend-dot--prod" aria-hidden="true"></span>
-                Uso Diário / Produção
-            </span>
-            <span class="skills-legend-item">
-                <span class="skills-legend-dot skills-legend-dot--proj" aria-hidden="true"></span>
-                Aplicado em Projetos / Estudo Avançado
-            </span>
-        </div>
-    
-        <div class="skills-row">
+        <div class="jp-skills-grid">
             <!-- Card 1: Desenvolvimento Web -->
-            <div class="skills-column">
-                <h3 class="title">Desenvolvimento Web</h3>
-                <div class="skills-box">
-                    <div class="skills-content">
-                        <div class="skills-badges">
-                            <span class="skill-badge skill-badge--prod">JavaScript</span>
-                            <span class="skill-badge skill-badge--prod">TypeScript</span>
-                            <span class="skill-badge skill-badge--prod">HTML5 &amp; CSS3</span>
-                            <span class="skill-badge skill-badge--prod">Tailwind CSS</span>
-                            <span class="skill-badge skill-badge--prod">React</span>
-                            <span class="skill-badge skill-badge--prod">Next.js</span>
-                            <span class="skill-badge skill-badge--prod">Node.js</span>
-                            <span class="skill-badge skill-badge--prod">Express.js</span>
-                            <span class="skill-badge skill-badge--prod">APIs REST</span>
-                            <span class="skill-badge skill-badge--prod">SQL &amp; PostgreSQL</span>
-                            <span class="skill-badge skill-badge--prod">Prisma ORM</span>
-                            <span class="skill-badge skill-badge--prod">Supabase</span>
-                            <span class="skill-badge skill-badge--prod">Autenticação JWT</span>
-                            <span class="skill-badge skill-badge--prod">Integração com APIs de IA</span>
-                            <span class="skill-badge skill-badge--proj">Java</span>
-                            <span class="skill-badge skill-badge--proj">Spring Boot</span>
-                            <span class="skill-badge skill-badge--proj">React Native</span>
-                            <span class="skill-badge skill-badge--proj">Redux</span>
-                            <span class="skill-badge skill-badge--proj">Sequelize</span>
+            <article class="jp-skills-card">
+                <header class="jp-skills-card-header">
+                    <div class="jp-skills-card-title-group">
+                        <svg class="jp-skills-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                        <h3 class="jp-skills-card-title">Desenvolvimento Web</h3>
+                    </div>
+                    <span class="jp-skills-card-tag">Full Stack &amp; APIs</span>
+                </header>
+
+                <div class="jp-skills-groups">
+                    <div class="jp-skills-group">
+                        <span class="jp-skills-group-label jp-skills-group-label--prod">Stack Principal / Produção</span>
+                        <div class="jp-skills-chips">
+                            <span class="jp-skills-chip jp-skills-chip--prod">JavaScript</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">TypeScript</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">React</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Next.js</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Node.js</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Express.js</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">HTML5 &amp; CSS3</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Tailwind CSS</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">APIs REST</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">SQL &amp; PostgreSQL</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Prisma ORM</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Supabase</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Autenticação JWT</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Integração com APIs de IA</span>
+                        </div>
+                    </div>
+
+                    <div class="jp-skills-group">
+                        <span class="jp-skills-group-label jp-skills-group-label--proj">Projetos &amp; Estudo Avançado</span>
+                        <div class="jp-skills-chips">
+                            <span class="jp-skills-chip jp-skills-chip--proj">Java</span>
+                            <span class="jp-skills-chip jp-skills-chip--proj">Spring Boot</span>
+                            <span class="jp-skills-chip jp-skills-chip--proj">React Native</span>
+                            <span class="jp-skills-chip jp-skills-chip--proj">Redux</span>
+                            <span class="jp-skills-chip jp-skills-chip--proj">Sequelize</span>
                         </div>
                     </div>
                 </div>
-            </div>
-    
+            </article>
+
             <!-- Card 2: Redes e Cloud -->
-            <div class="skills-column">
-                <h3 class="title">Redes e Cloud</h3>
-                <div class="skills-box">
-                    <div class="skills-content">
-                        <div class="skills-badges">
-                            <span class="skill-badge skill-badge--prod">DNS &amp; Cloudflare</span>
-                            <span class="skill-badge skill-badge--prod">SSL/TLS</span>
-                            <span class="skill-badge skill-badge--prod">TCP/IP &amp; DHCP</span>
-                            <span class="skill-badge skill-badge--prod">Diagnóstico &amp; Troubleshooting de Redes</span>
-                            <span class="skill-badge skill-badge--prod">Vercel</span>
-                            <span class="skill-badge skill-badge--prod">CI/CD</span>
-                            <span class="skill-badge skill-badge--proj">NAT, Firewall &amp; VPN</span>
-                            <span class="skill-badge skill-badge--proj">AWS (EC2, S3, Lambda)</span>
-                            <span class="skill-badge skill-badge--proj">Docker</span>
+            <article class="jp-skills-card">
+                <header class="jp-skills-card-header">
+                    <div class="jp-skills-card-title-group">
+                        <svg class="jp-skills-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+                        </svg>
+                        <h3 class="jp-skills-card-title">Redes e Cloud</h3>
+                    </div>
+                    <span class="jp-skills-card-tag">Infraestrutura &amp; Deploy</span>
+                </header>
+
+                <div class="jp-skills-groups">
+                    <div class="jp-skills-group">
+                        <span class="jp-skills-group-label jp-skills-group-label--prod">Stack Principal / Produção</span>
+                        <div class="jp-skills-chips">
+                            <span class="jp-skills-chip jp-skills-chip--prod">DNS &amp; Cloudflare</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">SSL/TLS</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">TCP/IP &amp; DHCP</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Troubleshooting de Redes</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Vercel</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">CI/CD</span>
+                        </div>
+                    </div>
+
+                    <div class="jp-skills-group">
+                        <span class="jp-skills-group-label jp-skills-group-label--proj">Projetos &amp; Estudo Avançado</span>
+                        <div class="jp-skills-chips">
+                            <span class="jp-skills-chip jp-skills-chip--proj">NAT, Firewall &amp; VPN</span>
+                            <span class="jp-skills-chip jp-skills-chip--proj">AWS (EC2, S3, Lambda)</span>
+                            <span class="jp-skills-chip jp-skills-chip--proj">Docker</span>
                         </div>
                     </div>
                 </div>
-            </div>
-    
+            </article>
+
             <!-- Card 3: Segurança da Informação e Gestão -->
-            <div class="skills-column">
-                <h3 class="title">Segurança da Informação e Gestão</h3>
-                <div class="skills-box">
-                    <div class="skills-content">
-                        <div class="skills-badges">
-                            <span class="skill-badge skill-badge--prod">Secure Coding</span>
-                            <span class="skill-badge skill-badge--prod">LGPD</span>
-                            <span class="skill-badge skill-badge--prod">Controle de Acesso (IAM)</span>
-                            <span class="skill-badge skill-badge--prod">Git &amp; GitHub</span>
-                            <span class="skill-badge skill-badge--prod">GitFlow</span>
-                            <span class="skill-badge skill-badge--prod">Metodologias Ágeis (Scrum &amp; Kanban)</span>
-                            <span class="skill-badge skill-badge--prod">Jira &amp; Trello</span>
-                            <span class="skill-badge skill-badge--proj">Zero Trust</span>
-                            <span class="skill-badge skill-badge--proj">Bitbucket</span>
-                            <span class="skill-badge skill-badge--proj">Product Owner (PO) / Modelo Squad</span>
+            <article class="jp-skills-card">
+                <header class="jp-skills-card-header">
+                    <div class="jp-skills-card-title-group">
+                        <svg class="jp-skills-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                            <path d="m9 12 2 2 4-4"></path>
+                        </svg>
+                        <h3 class="jp-skills-card-title">Segurança da Informação e Gestão</h3>
+                    </div>
+                    <span class="jp-skills-card-tag">AppSec, LGPD &amp; Ágil</span>
+                </header>
+
+                <div class="jp-skills-groups">
+                    <div class="jp-skills-group">
+                        <span class="jp-skills-group-label jp-skills-group-label--prod">Stack Principal / Produção</span>
+                        <div class="jp-skills-chips">
+                            <span class="jp-skills-chip jp-skills-chip--prod">Secure Coding</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">LGPD</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Controle de Acesso (IAM)</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Git &amp; GitHub</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">GitFlow</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Scrum &amp; Kanban</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Jira &amp; Trello</span>
+                        </div>
+                    </div>
+
+                    <div class="jp-skills-group">
+                        <span class="jp-skills-group-label jp-skills-group-label--proj">Projetos &amp; Estudo Avançado</span>
+                        <div class="jp-skills-chips">
+                            <span class="jp-skills-chip jp-skills-chip--proj">Zero Trust</span>
+                            <span class="jp-skills-chip jp-skills-chip--proj">Bitbucket</span>
+                            <span class="jp-skills-chip jp-skills-chip--proj">Product Owner (Modelo Squad)</span>
                         </div>
                     </div>
                 </div>
-            </div>
+            </article>
 
             <!-- Card 4: Suporte Técnico e Sistemas Operacionais -->
-            <div class="skills-column">
-                <h3 class="title">Suporte Técnico e Sistemas Operacionais</h3>
-                <div class="skills-box">
-                    <div class="skills-content">
-                        <div class="skills-badges">
-                            <span class="skill-badge skill-badge--prod">Windows (Diagnóstico &amp; Otimização)</span>
-                            <span class="skill-badge skill-badge--prod">Gerenciamento de Processos</span>
-                            <span class="skill-badge skill-badge--prod">Suporte Técnico (Help Desk / Service Desk)</span>
-                            <span class="skill-badge skill-badge--prod">Documentação Técnica</span>
-                            <span class="skill-badge skill-badge--prod">Diagnóstico de Hardware</span>
-                            <span class="skill-badge skill-badge--proj">Linux &amp; Kali Linux (CLI / Bash)</span>
+            <article class="jp-skills-card">
+                <header class="jp-skills-card-header">
+                    <div class="jp-skills-card-title-group">
+                        <svg class="jp-skills-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="4 17 10 11 4 5"></polyline>
+                            <line x1="12" x2="20" y1="19" y2="19"></line>
+                        </svg>
+                        <h3 class="jp-skills-card-title">Suporte Técnico e Sistemas Operacionais</h3>
+                    </div>
+                    <span class="jp-skills-card-tag">Windows, Linux &amp; Operação</span>
+                </header>
+
+                <div class="jp-skills-groups">
+                    <div class="jp-skills-group">
+                        <span class="jp-skills-group-label jp-skills-group-label--prod">Stack Principal / Produção</span>
+                        <div class="jp-skills-chips">
+                            <span class="jp-skills-chip jp-skills-chip--prod">Windows (Diagnóstico &amp; Otimização)</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Gerenciamento de Processos</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Help Desk / Service Desk</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Documentação Técnica</span>
+                            <span class="jp-skills-chip jp-skills-chip--prod">Diagnóstico de Hardware</span>
+                        </div>
+                    </div>
+
+                    <div class="jp-skills-group">
+                        <span class="jp-skills-group-label jp-skills-group-label--proj">Projetos &amp; Estudo Avançado</span>
+                        <div class="jp-skills-chips">
+                            <span class="jp-skills-chip jp-skills-chip--proj">Linux &amp; Kali Linux (CLI / Bash)</span>
                         </div>
                     </div>
                 </div>
-            </div>
-        </div> <!-- row -->
+            </article>
+        </div>
     </section>
     
     
