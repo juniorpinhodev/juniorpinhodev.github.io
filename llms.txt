@@ -1,0 +1,46 @@
+# Junior Pinho DEV — Jedir de Oliveira Pinho Junior
+
+> Portfólio oficial de Jedir de Oliveira Pinho Junior (Junior Pinho / Junior Pinho DEV), Desenvolvedor Full Stack, Especialista em Segurança da Informação (MBA) e Analista de Suporte Técnico e Redes, baseado em Palhoça, Grande Florianópolis, Santa Catarina, Brasil.
+
+## Identificação e Links Canônicos
+
+- **Nome Completo:** Jedir de Oliveira Pinho Junior
+- **Nome Profissional / Marca:** Junior Pinho | Junior Pinho DEV (`juniorpinhodev`)
+- **Site Oficial (PT-BR):** https://juniorpinho.dev/
+- **Versão em Inglês (EN):** https://juniorpinho.dev/languages/english.html
+- **GitHub:** https://github.com/juniorpinhodev
+- **LinkedIn:** https://www.linkedin.com/in/juniorpinhodev
+- **E-mail:** juniorpinhodev@gmail.com
+- **Telefone / WhatsApp:** +55 (48) 99959-3996
+- **Localização:** Palhoça, Santa Catarina, Brasil (atuação presencial na Grande Florianópolis, híbrida ou remota)
+- **Idiomas:** Português (pt-BR), Inglês (en), Espanhol (es)
+
+## Resumo Executivo
+
+Jedir de Oliveira Pinho Junior, conhecido profissionalmente como Junior Pinho (Junior Pinho DEV), é um Desenvolvedor Full Stack com Bacharelado em Ciência da Computação (2025) e pós-graduação (MBA) em Segurança da Informação / Cyber Security (2026) pelo Centro Universitário União das Américas (Descomplica), além de formação profissionalizante pelo programa Floripa Mais Tec (SENAI/SC, 2024).
+
+Atua no desenvolvimento de aplicações web ponta a ponta, desde interfaces modernas e responsivas até sistemas back-end, modelagem de bancos de dados relacionais, automações com APIs de Inteligência Artificial e gestão de infraestrutura em nuvem e redes, aplicando boas práticas de Secure Coding, proteção de dados (LGPD) e arquitetura Zero Trust. Antes da transição para a tecnologia, atuou por 10 anos na área de segurança patrimonial no Banco do Brasil e como empreendedor entre 2018 e 2022.
+
+## Formação Acadêmica e Certificações
+
+- **Pós-Graduação (MBA) em Segurança da Informação (Cyber Security)** — Centro Universitário União das Américas (Descomplica), conclusão em 2026.
+- **Bacharelado em Ciência da Computação** — Centro Universitário União das Américas (Descomplica), conclusão em 2025.
+- **Analista de Desenvolvimento Web Full Stack, Back-end e Front-end** — SENAI/SC (Programa Floripa Mais Tec), conclusão em 2024 (incluindo atuação como Product Owner em dois projetos em modelo Squad com metodologias ágeis).
+
+## Experiência Profissional e Projetos em Produção
+
+- **Junior Pinho DEV (2024 — Atual):** Desenvolvimento, implantação e manutenção de aplicações web full stack para clientes e instituições, com integração front-end e back-end via APIs REST, lógica server-side (Next.js API Routes e Express.js), autenticação JWT, PostgreSQL e gestão de infraestrutura web (zonas DNS na Cloudflare, certificados SSL/TLS, controle de acesso e deploy automatizado na Vercel e Railway).
+- **ONG Amigo Down (Voluntário):** https://amigodown.org — Desenvolvimento e evolução contínua da plataforma web institucional em produção com integração a APIs REST e banco de dados (Next.js, TypeScript, Tailwind CSS, APIs REST, PostgreSQL).
+- **Dra. Mariana F. Barcellos:** https://www.marianafbarcellos.com — Plataforma institucional com formulários automatizados de e-mail, integração com APIs REST, gestão de DNS na Cloudflare e otimização avançada de SEO técnico e GEO (Next.js, TypeScript, Tailwind CSS, APIs REST, Cloudflare, SEO/GEO).
+- **Portal 49ers Fiéis:** https://49ersfieis.com — Construção e operação de portal de notícias com automação por APIs de IA, calendário de jogos integrado ao Supabase e publicação automatizada na Vercel (Next.js, TypeScript, Tailwind CSS, Supabase, APIs de IA, Vercel).
+- **EEB Bela Vista:** Site institucional full stack com front-end responsivo, back-end via APIs REST e painel autenticado (JWT) para atualização de conteúdo (Next.js, TypeScript, Tailwind CSS, APIs REST, JWT, PostgreSQL).
+- **Código Aberto:** Repositórios públicos disponíveis em https://github.com/juniorpinhodev.
+
+## Matriz de Competências Técnicas
+
+- **Desenvolvimento Web Full Stack:** JavaScript, TypeScript, Java, HTML5, CSS3, React, Next.js, React Native, Tailwind CSS, Redux, Node.js, Express.js, Spring Boot, APIs REST, Autenticação JWT, Integração com APIs de IA.
+- **Bancos de Dados:** SQL, PostgreSQL, Prisma ORM, Supabase, Sequelize.
+- **Redes e Infraestrutura Cloud:** TCP/IP, DNS, DHCP, NAT, Firewall, VPN, SSL/TLS, Cloudflare, AWS (EC2, S3, Lambda), Docker, CI/CD, Vercel, Railway.
+- **Segurança da Informação e Governança:** Secure Coding, LGPD, Zero Trust, Controle de Acesso (IAM).
+- **Suporte Técnico e Sistemas Operacionais:** Windows (diagnóstico e otimização), Linux e Kali Linux (CLI/Bash), Help Desk / Service Desk, diagnóstico de hardware, gerenciamento de processos, documentação técnica.
+- **Versionamento e Metodologias Ágeis:** Git, GitHub, Bitbucket, GitFlow, Scrum, Kanban, Squad, Jira, Trello.

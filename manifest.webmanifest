@@ -1,0 +1,22 @@
+{
+  "name": "Junior Pinho DEV — Portfólio Oficial",
+  "short_name": "Junior Pinho DEV",
+  "description": "Portfólio de Jedir de Oliveira Pinho Junior (Junior Pinho) — Desenvolvedor Full Stack, MBA em Segurança da Informação e Infraestrutura Cloud.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#081b29",
+  "theme_color": "#081b29",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/image/Foto_Perfil_Junior_Pinho_Dev.png",
+      "sizes": "1000x1000",
+      "type": "image/png"
+    },
+    {
+      "src": "/image/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}
