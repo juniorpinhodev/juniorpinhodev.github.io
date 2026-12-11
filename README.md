@@ -15,7 +15,7 @@ Atualmente atuo como desenvolvedor autônomo pela **Junior Pinho DEV** e como de
 * **Desenvolvimento Web:** JavaScript, TypeScript, Java, HTML5, CSS3, React, Next.js, React Native, Tailwind CSS, Redux, Node.js, Express.js, Spring Boot, APIs REST, SQL, PostgreSQL, Prisma ORM, Supabase, Sequelize, Autenticação JWT e Integração com APIs de IA.
 * **Redes & Cloud:** TCP/IP, DNS, DHCP, NAT, Firewall, VPN, SSL/TLS, Cloudflare, Troubleshooting de Redes, AWS (EC2, S3, Lambda), Docker, CI/CD e Vercel.
 * **Segurança da Informação & Gestão:** Secure Coding, LGPD, Zero Trust, Controle de Acesso (IAM), Git, GitHub, Bitbucket, GitFlow, Metodologias Ágeis (Scrum, Kanban), Modelo Squad, Jira e Trello.
-* **Suporte Técnico & Sistemas:** Windows (diagnóstico, gerenciamento de processos e otimização), Linux / Kali Linux (CLI/Bash), Diagnóstico de Hardware, Help Desk / Service Desk e Documentação Técnica[cite: 5, 6].
+* **Suporte Técnico & Sistemas:** Windows (diagnóstico, gerenciamento de processos e otimização), Linux / Kali Linux (CLI/Bash), Diagnóstico de Hardware, Help Desk / Service Desk e Documentação Técnica.
 
 ---
 
@@ -24,4 +24,4 @@ Atualmente atuo como desenvolvedor autônomo pela **Junior Pinho DEV** e como de
 * **Portfólio:** [juniorpinho.dev](https://juniorpinho.dev)
 * **LinkedIn:** [linkedin.com/in/juniorpinhodev](https://www.linkedin.com/in/juniorpinhodev)
 * **GitHub:** [github.com/juniorpinhodev](https://github.com/juniorpinhodev)
-* **E-mail:** juniorpinhodev@gmail.com[cite: 5]
+* **E-mail:** [juniorpinhodev@gmail.com](mailto:juniorpinhodev@gmail.com)
